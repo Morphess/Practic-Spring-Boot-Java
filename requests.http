@@ -1,0 +1,45 @@
+### Ping
+GET http://localhost:8080/ping
+
+### Get all orders
+GET http://localhost:8080/orders
+
+### Get order by id
+GET http://localhost:8080/orders/1
+
+### Add order
+POST http://localhost:8080/orders
+Content-Type: application/json
+
+{
+  "products": [
+    {
+      "name": "Keyboard",
+      "price": 1200.00
+    },
+    {
+      "name": "Mouse",
+      "price": 650.00
+    }
+  ]
+}
+
+### Update order
+PUT http://localhost:8080/orders/1
+Content-Type: application/json
+
+{
+  "products": [
+    {
+      "name": "Monitor",
+      "price": 7500.00
+    },
+    {
+      "name": "HDMI Cable",
+      "price": 300.00
+    }
+  ]
+}
+
+### Delete order
+DELETE http://localhost:8080/orders/1
